@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "139119456172",
+    "project_id": "newsblog-fc923",
+    "storage_bucket": "newsblog-fc923.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139119456172:android:d4cbe048fe94f089c65409",
+        "android_client_info": {
+          "package_name": "com.example.news_blog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhYqjnrD0FRR1c7xTX84aYbEqiBnfqWiQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139119456172:android:2608dbd8e777ade6c65409",
+        "android_client_info": {
+          "package_name": "com.example.newsblog_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhYqjnrD0FRR1c7xTX84aYbEqiBnfqWiQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
